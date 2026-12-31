@@ -4,6 +4,8 @@
 
 GFP turns your training results into one score. Push-ups, running times and lifted weights all flow into a single number, so progress becomes something you can measure in percent.
 
+<img src="docs/preview.jpg" alt="GFP web prototype: start page with the one-score idea">
+
 ## The origin of the idea
 I got the idea while reading *Atomic Habits* by James Clear. At the end of the book, basketball players are rated with a single number built from their stats. Every season a player has to improve that number by at least about 1 percent, otherwise they are cut from the team.
 
